@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VrRAD</title>
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+    <div class="wrapper">
+<!--------------------------------------------------------ШАПКА-------------------------------------------------------------------->
+        <header class="header">
+            <div class="container">
+                <div class="header_content">
+                    <a class="logo header_logo" href="/">
+                        <img class="header_gerb" src="./img/GerbRF.svg" alt="Герб РФ">
+                        <div class="logo_elementOne header_elementLogoOne">
+                            Vr
+                        </div>
+                        <div class="logo_elementTwo header_elementLogoTwo">
+                            RAD
+                        </div>
+                        <img class="header_gerb gerbTpek" src="./img/tpek.png" alt="Герб ТПЭК">
+                    </a>
+                    <nav class="header_nav">
+                        <div id="followBlock"></div>
+                        <a href="javascript:void(0);" tabindex="1" value="0" class="header_link">
+                            Прототип
+                        </a>
+                        <a href="javascript:void(0);" tabindex="2" value="1" class="header_link">
+                            Описание
+                        </a>
+                        <a href="javascript:void(0);" tabindex="3" value="2" class="header_link">
+                            Цели
+                        </a>
+                        <a href="javascript:void(0);" tabindex="4" value="3" class="header_link">
+                            О нас
+                        </a>
+                    </nav>
+                </div>
+            </div>
+        </header>
+<!--------------------------------------------------------ПРОТОТИП-------------------------------------------------------------------->
+        <section class="sectionOne">
+            <div class="container">
+                <!-- НАЧАЛЬНЫЙ БЛОК ВЫБОРА ЭКСКУРСИИ -->
+                <div value="0" class="activeBlock switchBlock">
+                    <h2 class="titleOne sectionOne_title">
+                        Экскурсия
+                    </h2>
+                    <h3 class="sectionOne_subtitle" title="Данная версия в разработке!">
+                        Прототип
+                    </h3>
+                    <div class="sectionOne_content">
+                        <a class="sectionOne_excursionOne ibg" value="1" href="./excursTPEC.html">
+                            Тверской промышленно-экономический колледж
+                        </a>
+                        <a class="sectionOne_excursionTwo ibg" value="2" href="./excursRussiaMuseum.html">
+                            Россия - моя история
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!--------------------------------------------------------СТАТЬИ-------------------------------------------------------------------->
+        <section class="sectionTwo">
+            <div class="container">
+                <!-- БЛОК ОПИСАНИЕ (ПОЯВЛЯЕТСЯ ПРИ ПЕРВОМ ВХОДЕ НА СТРАНИЦУ) -->
+                <div value="0" class="activeBlock switchBlock">
+                    <h2 class="titleTwo sectionTwo_title">
+                        Описание
+                    </h2>
+                    <h3 class="sectionTwo_alertTitle">
+                        VrRAD – Современный сервис путешествия в виртуальной реальности.
+                        Вы можете оказаться в любое время, в любой точке мира, при помощи наличия интернет-соединения и смартфона. 
+                        Данная технология набирает все большие обороты, так как в нынешнее время люди не могут путешествовать из-за ряда причин, 
+                        именно поэтому на помощь приходит VrRAD.
+                        На нашей платформе обычные пользователи могут посещать выставки, различного рода мероприятия и делать все это, 
+                        не выходя из дома и затратив меньшее количество сил и времени, чем сама поездка.
+
+                    </h3>
+                    <div value="switchBlock" class="sectionTwo_point upperTo">
+                        <img value="switchBlock" class="sectionTwo_imgArrow" src="./img/arrow.svg" alt="стрелка вверх">
+                    </div>
+                </div>
+            </div>
+        </section>
+<!--------------------------------------------------------Цели-------------------------------------------------------------------->
+        <section class="sectionThree">
+            <div class="container">
+                <div class="sectionThree_content">
+                    <h2 class="titleOne sectionThree_title">
+                        Цели
+                    </h2>
+                    <div class="sectionThree_contentBlocks">
+                        <div class="sectionThree_block blockThree">
+                            <div class="sectionThree_picture">
+                                <img class="sectionThree_img" src="./img/Hat.svg" alt="конфедератка">
+                            </div>
+                            <div class="sectionThree_text">
+                                Образование
+                            </div>
+                        </div>
+                        <div class="sectionThree_block blockTwo">
+                            <div class="sectionThree_picture">
+                                <img class="sectionThree_img" src="./img/Edication.svg" alt="Воспитание">
+                            </div>
+                            <div class="sectionThree_text">
+                                Воспитание
+                            </div>
+                        </div>
+                        <div class="sectionThree_block blockOne">
+                            <div class="sectionThree_picture">
+                                <img class="sectionThree_img" src="./img/Museum.svg" alt="Музей">
+                            </div>
+                            <div class="sectionThree_text">
+                                Культура
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+<!--------------------------------------------------------О нас-------------------------------------------------------------------->
+        <section class="sectionFour">
+            <div class="container">
+                <h2 class="titleTwo sectionFour_title">
+                    О нас
+                </h2>
+                <img class="sectionFour_teamImg" src="./img/teamRAD.jpg" alt="Команда RAD">
+                <div class="team">
+                    <div class="team_column">
+                        <div class="team_row">
+                            <div class="team_info">
+                                <img class="team_img" src="./img/User.svg" alt="Пользователь">
+                                Павлов Илья
+                            </div>
+                            <a class="team_info" target="_blank" href="mailto:ilia.pavlov03@gmail.com">
+                                <img class="team_img" src="./img/email.svg" alt="Почта">
+                                ilia.pavlov03@gmail.com
+                            </a>
+                            <a class="team_info" target="_blank" href="https://vk.com/pavliknumberone">
+                                <img class="team_img" src="./img/VK.svg" alt="ВК">
+                                https://vk.com/pavliknumberone
+                            </a>
+                        </div>
+                        <div class="team_row">
+                            <div class="team_info">
+                                <img class="team_img" src="./img/User.svg" alt="Пользователь">
+                                Муслаев Павел
+                            </div>
+                            <a class="team_info" target="_blank" href="mailto:muslaevpavel@gmail.com">
+                                <img class="team_img" src="./img/email.svg" alt="Почта">
+                                muslaevpavel@gmail.com
+                            </a>
+                            <a class="team_info" target="_blank" href="https://vk.com/goose_metropolitan">
+                                <img class="team_img" src="./img/VK.svg" alt="ВК">
+                                https://vk.com/goose_metropolitan
+                            </a>
+                        </div>
+                        <div class="team_row">
+                            <div class="team_info">
+                                <img class="team_img" src="./img/User.svg" alt="Пользователь">
+                                Мохов Владимир
+                            </div>
+                            <a class="team_info" target="_blank" href="mailto:ms1648307@gmail.com">
+                                <img class="team_img" src="./img/email.svg" alt="Почта">
+                                ms1648307@gmail.com
+                            </a>
+                            <a class="team_info" target="_blank" href="https://vk.com/vmokhov2000">
+                                <img class="team_img" src="./img/VK.svg" alt="ВК">
+                                https://vk.com/vmokhov2000
+                            </a>
+                        </div>
+                    </div>
+                    <div class="team_column">
+                        <div class="team_row">
+                            <div class="team_infoTwo">
+                                Чирик Артем
+                                <img class="team_imgTwo" src="./img/User.svg" alt="Пользователь">
+                            </div>
+                            <a class="team_infoTwo" target="_blank" href="mailto:is.awa@mail.ru">
+                                is.awa@mail.ru
+                                <img class="team_imgTwo" src="./img/email.svg" alt="Почта">
+                            </a>
+                            <a class="team_infoTwo" target="_blank" href="https://vk.com/swarkiss">
+                                https://vk.com/swarkiss
+                                <img class="team_imgTwo" src="./img/VK.svg" alt="ВК">
+                            </a>
+                        </div>
+                        <div class="team_row">
+                            <div class="team_infoTwo">
+                                Черенков Сергей
+                                <img class="team_imgTwo" src="./img/User.svg" alt="Пользователь">
+                            </div>
+                            <a class="team_infoTwo" target="_blank" href="mailto:chsergeyswork@gmail.com">
+                                chsergeyswork@gmail.com
+                                <img class="team_imgTwo" src="./img/email.svg" alt="Почта">
+                            </a>
+                            <a class="team_infoTwo" target="_blank" href="https://vk.com/id216112741">
+                                https://vk.com/id216112741
+                                <img class="team_imgTwo" src="./img/VK.svg" alt="ВК">
+                            </a>
+                        </div>
+                        <div class="team_row">
+                            <div class="team_infoTwo">
+                                Смирнов Артем
+                                <img class="team_imgTwo" src="./img/User.svg" alt="Пользователь">
+                            </div>
+                            <a class="team_infoTwo" target="_blank" href="mailto:pyshistikp@gmail.com	">
+                                pyshistikp@gmail.com
+                                <img class="team_imgTwo" src="./img/email.svg" alt="Почта">
+                            </a>
+                            <a class="team_infoTwo" target="_blank" href="https://vk.com/artqweras">
+                                https://vk.com/artqweras
+                                <img class="team_imgTwo" src="./img/VK.svg" alt="ВК">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <span class="sectionFour_text">
+                    Мы команда начинающих разработчиков! Обучаемся своему любимому делу в Тверском промышленно-экономическом колледже.
+                    В свободное от учебы время мы чаще всего работаем над каким-нибудь новым конкурсом или же просто делимся новостями из наших сфер разработки,
+                    ведь почти все являются разработчиками разных сфер, кто-то делает сайты, кто-то делает мобильные приложения, а кто-то делает игры.
+                    Нас объединяет общая цель, развиваться в данной сфере и делать различные проекты в команде.
+                    
+                </span>
+            </div>
+        </section>
+<!--------------------------------------------------------ПОДВАЛ-------------------------------------------------------------------->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer_content">
+                    <div class="footer_contentBlockOne">
+                        <div class="footer_case caseOne">
+                            <p class="footer_subtitle">
+                                Контакты: 
+                            </p>
+                            <div class="footer_infoCompany">
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/phone.svg" alt="телефон">
+                                    <a class="footer_infoLink" href="tel:+7 904 020-45-69">
+                                        +7 904 020-45-69
+                                    </a>
+                                </div>
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/mail.svg" alt="письмо">
+                                    <a class="footer_infoLink" href="mailto:support@rosautodev.ru">
+                                        support@rosautodev.ru
+                                    </a>
+                                </div>
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/tpec.png" alt="ТПЭК">
+                                    <a class="footer_infoLink" href="https://tverpek.ru"  target="_blank">
+                                        https://tverpek.ru
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer_case caseTwo">
+                            <h3 class="footer_title">
+                                Мы рады что вы пользуетесь нашим сервисом!
+                            </h3>
+                            <hr class="hr">
+                        </div>
+                        <div class="footer_case caseThree">
+                            <div class="footer_caseContent">
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/TWINKLE.svg" alt="TWINKLE">
+                                </div>
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/PINCOM.svg" alt="PINCOM">
+                                </div>
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/RosAutoDev.svg" alt="RosAutoDev">
+                                </div>
+                            </div>
+                            <hr class="hr">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_contentBlockTwo">
+                <p class="footer_autor">
+                    &copy; RAD, 2022
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+<!-- <script src="./scripts/modules/swithBlock.js"></script> -->
+<script src="./scripts/modules/scroll.js"></script>
+</html>

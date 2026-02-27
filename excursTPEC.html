@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экскурсия</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="stylesheet" href="TemplateData/style.css">
+    <link rel="icon" href="./img/favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header headerTransition">
+            <div class="container">
+                <div class="header_contentTransition">
+                    <a class="header_buttonTransition" href="./main.html">
+                        <img class="header_imgArraow" src="./img/ArrowLeft.svg" alt="Стрелка влево">
+                    </a>
+                    <a class="logo header_logo logoCenter" href="./main.html">
+                        <img class="header_gerb" src="./img/GerbRF.svg" alt="Герб РФ">
+                        <div class="logo_elementOne header_elementLogoOne">
+                            Vr
+                        </div>
+                        <div class="logo_elementTwo header_elementLogoTwo">
+                            RAD
+                        </div>
+                        <img class="header_gerb gerbTpek" src="./img/tpek.png" alt="Герб ТПЭК">
+                    </a>
+                    <a class="header_buttonTransition" href="./excursRussiaMuseum.html">
+                        <img class="header_imgArraowRight" src="./img/ArrowLeft.svg" alt="Стрелка вправо">
+                    </a>
+                </div>
+            </div>
+        </header>
+        <section class="sectionTwo sectionTwoTransition">
+            <div class="container">
+                <!-- СТАТЬЯ О ТПЭКЕ -->
+                <div class="activeBlock">
+                    <div class="sectionTwo_header">
+                        <div class="sectionTwo_picture">
+                            <img class="sectionTwo_imgTPEC" src="./img/TPEС.svg" alt="ТПЭК">
+                        </div>
+                        <h2 class="titleTwo sectionTwo_subtitle">
+                            ТВЕРСКОЙ ПРОМЫШЛЕННО - ЭКОНОМИЧЕСКИЙ КОЛЛЕДЖ
+                        </h2>
+                    </div>
+                    <span class="sectionTwo_content">
+                        <h3 class="sectionTwo_subsubtitle">
+                            Государственное бюджетное профессиональное образовательное учреждение
+                        </h3>
+                        <p class="sectionTwo_paragraph">
+                            Наша миссия - это воспитание личности и специалиста через систему образования нашего колледжа.
+                        </p>
+                        <p class="sectionTwo_paragraph">
+                            Всей своей деятельностью Тверской промышленно - экономический колледж стремится стать самодостаточной организацией, 
+                            реализующей стратегию очного и заочного обучения на основе использования новейших информационных и образовательных технологий.
+                        </p>
+                        <p class="sectionTwo_paragraph">
+                            Сохраняя уже достигнутое, и внедряя инновации, колледж является гарантом качественного профессионального образования, 
+                            обеспечивающего возможность карьерного роста и достойного положения в обществе. Стратегическая цель ТПЭК – обеспечение 
+                            устойчивого и поступательного прогресса колледжа на основе приемственности почти вековых традиций и новой стратегии, 
+                            ориентированной на инновационное развитие, удовлетворение современных образовательных и интеллектуальных потребностей личности, 
+                            социальных партнеров, работодателей, общества.
+                        </p>
+                    </span>
+                    <a class="sectionTwo_link" href="https://tverpek.ru/" target="_blank">
+                        Перейти на сайт &#10132;
+                    </a>
+                </div>
+            </div>
+        </section>
+        <!--------------------------------------------------------ПРОТОТИП--------------------------------------------------------------------> 
+        <section class="sectionOne sectionOneTransition">
+            <div class="container">
+                <div class="activeBlock">
+                    <h2 class="titleOne sectionOne_title">
+                        Экскурсия
+                    </h2>
+                    <h3 class="sectionOne_subtitle">
+                        Прототип
+                    </h3>
+                    <div class="sectionOne_prototype">
+                        <div id="unity-container" class="unity-desktop">
+                            <canvas id="unity-canvas"></canvas>
+                            <div id="unity-loading-bar">
+                                <div id="unity-logo"></div>
+                                <div id="unity-progress-bar-empty">
+                                    <div id="unity-progress-bar-full"></div>
+                                </div>
+                            </div>
+                            <div id="unity-warning"> </div>
+                            <div id="unity-footer">
+                                <div id="unity-fullscreen-button"></div>
+                                <div id="unity-build-title">Полноэкранный режим</div>
+                            </div>
+                        </div>    
+                          <script>
+                            var container = document.querySelector("#unity-container");
+                            var canvas = document.querySelector("#unity-canvas");
+                            var loadingBar = document.querySelector("#unity-loading-bar");
+                            var progressBarFull = document.querySelector("#unity-progress-bar-full");
+                            var fullscreenButton = document.querySelector("#unity-fullscreen-button");
+                            var warningBanner = document.querySelector("#unity-warning");
+                      
+                            // Shows a temporary message banner/ribbon for a few seconds, or
+                            // a permanent error message on top of the canvas if type=='error'.
+                            // If type=='warning', a yellow highlight color is used.
+                            // Modify or remove this function to customize the visually presented
+                            // way that non-critical warnings and error messages are presented to the
+                            // user.
+                            function unityShowBanner(msg, type) {
+                              function updateBannerVisibility() {
+                                warningBanner.style.display = warningBanner.children.length ? 'block' : 'none';
+                              }
+                              var div = document.createElement('div');
+                              div.innerHTML = msg;
+                              warningBanner.appendChild(div);
+                              if (type == 'error') div.style = 'background: red; padding: 10px;';
+                              else {
+                                if (type == 'warning') div.style = 'background: yellow; padding: 10px;';
+                                setTimeout(function() {
+                                  warningBanner.removeChild(div);
+                                  updateBannerVisibility();
+                                }, 5000);
+                              }
+                              updateBannerVisibility();
+                            }
+                      
+                            var buildUrl = "Build";
+                            var loaderUrl = buildUrl + "/6.loader.js";
+                            var config = {
+                              dataUrl: buildUrl + "/6.data",
+                              frameworkUrl: buildUrl + "/6.framework.js",
+                              codeUrl: buildUrl + "/6.wasm",
+                              streamingAssetsUrl: "StreamingAssets",
+                              companyName: "RAD",
+                              productName: "Web3DViewer",
+                              productVersion: "0.2_trip_2",
+                              showBanner: unityShowBanner,
+                            };
+                      
+                            // By default Unity keeps WebGL canvas render target size matched with
+                            // the DOM size of the canvas element (scaled by window.devicePixelRatio)
+                            // Set this to false if you want to decouple this synchronization from
+                            // happening inside the engine, and you would instead like to size up
+                            // the canvas DOM size and WebGL render target sizes yourself.
+                            // config.matchWebGLToCanvasSize = false;
+                            
+                            // canvas.style.width = "200px";
+                            // canvas.style.height = "600px";
+                            loadingBar.style.display = "block";
+                      
+                            var script = document.createElement("script");
+                            script.src = loaderUrl;
+                            script.onload = () => {
+                              createUnityInstance(canvas, config, (progress) => {
+                                progressBarFull.style.width = 100 * progress + "%";
+                              }).then((unityInstance) => {
+                                loadingBar.style.display = "none";
+                                fullscreenButton.onclick = () => {
+                                  unityInstance.SetFullscreen(1);
+                                };
+                              }).catch((message) => {
+                                alert(message);
+                              });
+                            };
+                            document.body.appendChild(script);
+                          </script>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!--------------------------------------------------------ПОДВАЛ-------------------------------------------------------------------->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer_content">
+                    <div class="footer_contentBlockOne">
+                        <div class="footer_case caseOne">
+                            <p class="footer_subtitle">
+                                Контакты: 
+                            </p>
+                            <div class="footer_infoCompany">
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/phone.svg" alt="телефон">
+                                    <a class="footer_infoLink" href="tel:+7 904 020-45-69">
+                                        +7 904 020-45-69
+                                    </a>
+                                </div>
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/mail.svg" alt="письмо">
+                                    <a class="footer_infoLink" href="mailto:support@rosautodev.ru">
+                                        support@rosautodev.ru
+                                    </a>
+                                </div>
+                                <div class="footer_infoItems">
+                                    <img class="footer_img" src="./img/tpec.png" alt="ТПЭК">
+                                    <a class="footer_infoLink" href="https://tverpek.ru"  target="_blank">
+                                        https://tverpek.ru
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="footer_case caseTwo">
+                            <h3 class="footer_title">
+                                Мы рады что вы пользуетесь нашим сервисом!
+                            </h3>
+                            <hr class="hr">
+                        </div>
+                        <div class="footer_case caseThree">
+                            <div class="footer_caseContent">
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/TWINKLE.svg" alt="TWINKLE">
+                                </div>
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/PINCOM.svg" alt="PINCOM">
+                                </div>
+                                <div class="footer_company">
+                                    <img class="footer_companyImg" src="./img/RosAutoDev.svg" alt="RosAutoDev">
+                                </div>
+                            </div>
+                            <hr class="hr">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer_contentBlockTwo">
+                <p class="footer_autor">
+                    &copy; RAD, 2022
+                </p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
